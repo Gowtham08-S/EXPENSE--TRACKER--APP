@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Expense Tracker - Python Capstone Project</title>
-<meta name="description" content="Expense Tracker: a Flask + SQLite capstone project with an interactive live demo, architecture and database documentation.">
+<meta name="description" content="Python capstone Expense Tracker: interactive live demo, Flask and SQLite project evidence, architecture, database schema, setup instructions and submission resources.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B8%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -42,6 +42,7 @@ section.block>.wrap>h2{font-size:1.5rem;margin:0 0 6px}
 .lead{color:var(--muted);margin:0 0 16px}
 .card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
 .note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.9rem;margin:0 0 14px}
+.resources{display:flex;gap:8px;flex-wrap:wrap}
 
 /* ---------- demo app ---------- */
 .shell{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.06)}
@@ -113,6 +114,7 @@ footer.site{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;colo
   <div class="wrap bar">
     <span class="logo">💸 Expense Tracker</span>
     <nav>
+      <a class="hide-sm" href="#capstone">Capstone</a>
       <a class="hide-sm" href="#demo">Live demo</a>
       <a class="hide-sm" href="#features">Features</a>
       <a class="hide-sm" href="#architecture">Architecture</a>
@@ -125,12 +127,38 @@ footer.site{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;colo
 <main>
 <section class="hero wrap">
   <h1>Expense Tracker</h1>
-  <p>A portfolio-ready Python capstone project: record expenses, set monthly budgets and see where your money goes. Built with <strong>Flask</strong> and <strong>SQLite</strong>, with validation, logging, exception safety and 34 automated tests.</p>
+  <p>A portfolio-ready Python capstone: explore the interactive demo, review the Flask + SQLite architecture, and find the setup, schema and testing evidence in one place.</p>
   <div class="cta">
     <a class="btn" href="#demo">Try the live demo</a>
+    <a class="btn ghost" href="#capstone">Review capstone evidence</a>
     <a class="btn ghost" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP">View source code</a>
   </div>
   <div class="chips"><span class="chip">Python 3.12</span><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">Jinja2</span><span class="chip">unittest</span><span class="chip">Layered architecture</span></div>
+</section>
+
+<section class="block" id="capstone">
+  <div class="wrap">
+    <h2>Python capstone: project overview</h2>
+    <p class="lead">This page brings the live browser demo and the main project evidence together for reviewers.</p>
+    <div class="features">
+      <article class="card"><h3>1 · Complete Python application</h3><p>The Flask + SQLite app supports expense create, read, update and delete; a spending dashboard; monthly budgets; filtering; and CSV export. Screenshots below show the Python app.</p></article>
+      <article class="card"><h3>2 · Clean structure and safe handling</h3><p>Routes, services and repository code are separated. Validation, typed errors, exception-safe pages, rotating logs, CSRF checks and parameterized SQL are included.</p></article>
+      <article class="card"><h3>3 · Technical documentation</h3><p>Review the architecture, database schema, project structure, local setup steps and unittest instructions in the repository README and documentation.</p></article>
+      <article class="card"><h3>4 · Repository and deployed demo</h3><p>The source repository is public and this GitHub Pages site is the live interactive demo. Demo edits are stored in your browser; the full Python/SQLite app runs from the repository.</p></article>
+    </div>
+    <div class="panel" style="margin-top:12px">
+      <h3 style="margin:0 0 10px">Project and submission resources</h3>
+      <div class="resources">
+        <a class="btn small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP">GitHub repository</a>
+        <a class="btn ghost small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP#readme">Project README</a>
+        <a class="btn ghost small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP/blob/main/docs/ARCHITECTURE.md">Architecture notes</a>
+        <a class="btn ghost small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP/blob/main/docs/DEMO_SCRIPT.md">Demo video recording guide</a>
+        <a class="btn ghost small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP/blob/main/docs/SUBMISSION_CHECKLIST.md">Submission checklist</a>
+        <a class="btn ghost small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP/blob/main/LINKEDIN_POST.md">LinkedIn post draft</a>
+      </div>
+      <p class="note" style="margin-top:12px">The live site is an interactive demo, not a screen-recorded video. The repository includes a recording script; if your course requires a video, record and upload it separately. The LinkedIn item is a draft, not a published post.</p>
+    </div>
+  </div>
 </section>
 
 <section class="block" id="demo">
