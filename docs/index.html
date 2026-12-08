@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f7fb">
 <title>Expense Tracker — Python Capstone Project</title>
-<meta name="description" content="A Python, Flask and SQLite expense-tracking capstone with budgets, a spending dashboard, automated tests, and an interactive live demo.">
+<meta name="description" content="A Python and Flask expense-tracking capstone project featuring budgets, a spending dashboard, and an interactive browser demo.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-size='48' font-family='Arial' font-weight='700' fill='white'%3E%24%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -93,7 +93,7 @@ footer.site{padding:20px 0 30px;color:var(--muted);font-size:.8rem;text-align:ce
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Expense Tracker home"><span class="brand-mark" aria-hidden="true">₹</span><span>Expense Tracker<small>PYTHON CAPSTONE</small></span></a>
-    <nav class="main-nav" aria-label="Project navigation"><a href="#project">Project</a><a href="#architecture">Architecture</a><a href="#screenshots">Screenshots</a><a href="#setup">Run locally</a></nav>
+    <nav class="main-nav" aria-label="Project navigation"><a href="#project">Project</a></nav>
     <a class="btn small" href="#demo">Open demo <span aria-hidden="true">↘</span></a>
   </div>
 </header>
@@ -107,7 +107,7 @@ footer.site{padding:20px 0 30px;color:var(--muted);font-size:.8rem;text-align:ce
   </section>
   <section class="project block" id="project">
     <div class="wrap">
-      <div class="section-head"><span class="kicker">Project overview</span><h2>A practical Python finance application</h2><p>The capstone combines a layered Flask backend with a responsive interface. The deployed GitHub Pages workspace below is a browser-only demo; the full Flask application runs locally using the setup instructions.</p></div>
+      <div class="section-head"><span class="kicker">Project overview</span><h2>A practical Python finance application</h2><p>The capstone is a Python and Flask expense-tracking application with a responsive interface. This GitHub Pages site presents the project and an interactive browser demo; the source repository contains the full application.</p></div>
       <div class="feature-grid">
         <article class="feature-card"><h3>Expense management</h3><p>Create, review, edit and delete transactions with input validation, categories, payment methods and date filters.</p></article>
         <article class="feature-card"><h3>Spending dashboard</h3><p>See totals, transaction counts, daily averages, category breakdowns and a rolling six-month view.</p></article>
@@ -119,44 +119,7 @@ footer.site{padding:20px 0 30px;color:var(--muted);font-size:.8rem;text-align:ce
       <div class="tech-row"><span class="tech-chip">Python 3.12</span><span class="tech-chip">Flask</span><span class="tech-chip">SQLite</span><span class="tech-chip">Jinja2</span><span class="tech-chip">HTML + CSS</span><span class="tech-chip">unittest</span><span class="tech-chip">Gunicorn</span></div>
     </div>
   </section>
-  <section class="project block" id="architecture">
-    <div class="wrap">
-      <div class="section-head"><span class="kicker">Application architecture</span><h2>Clear separation of responsibilities</h2><p>HTTP requests flow through the route layer, then business rules and repository queries, before reaching the SQLite database. Validation and templates support the request layer.</p></div>
-      <div class="architecture" aria-label="Application flow">
-        <div class="arch-step"><strong>Browser</strong><span>Forms and pages</span></div><div class="arch-step"><strong>routes.py</strong><span>HTTP, CSRF, rendering</span></div><div class="arch-step"><strong>services.py</strong><span>Business rules</span></div><div class="arch-step"><strong>repository.py</strong><span>Parameterized SQL</span></div><div class="arch-step"><strong>SQLite</strong><span>Categories, expenses, budgets</span></div>
-      </div>
-      <p class="hero-note">Supporting modules include validators, typed exceptions, logging, money formatting and date utilities. Stored amounts use integer paise to avoid floating-point rounding.</p>
-    </div>
-  </section>
-  <section class="project block" id="screenshots">
-    <div class="wrap">
-      <div class="section-head"><span class="kicker">Flask application preview</span><h2>Key screens from the Python app</h2><p>These screenshots show the full Flask application interface, separate from the browser-only demo on this page.</p></div>
-      <div class="gallery">
-        <figure><img src="screenshots/dashboard.png" alt="Expense Tracker Flask dashboard with spending summary and chart" loading="lazy"><figcaption>Dashboard and spending summary</figcaption></figure>
-        <figure><img src="screenshots/expenses.png" alt="Expense Tracker Flask expense list" loading="lazy"><figcaption>Expense list and management</figcaption></figure>
-        <figure><img src="screenshots/add-expense.png" alt="Expense Tracker Flask add expense form" loading="lazy"><figcaption>Validated expense form</figcaption></figure>
-        <figure><img src="screenshots/budgets.png" alt="Expense Tracker Flask monthly budgets" loading="lazy"><figcaption>Monthly category budgets</figcaption></figure>
-      </div>
-    </div>
-  </section>
-  <section class="project block" id="setup">
-    <div class="wrap">
-      <div class="section-head"><span class="kicker">Get started</span><h2>Run the Python capstone locally</h2><p>Clone the source, install the requirements, then start Flask. The app initializes its SQLite database with sample data on first launch.</p></div>
-      <div class="setup-grid">
-        <div class="setup"><h3>Install and run</h3><pre>git clone https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP.git
-cd EXPENSE--TRACKER--APP
-python -m venv venv
-venv\Scripts\activate  # Windows
-pip install -r requirements.txt
-python run.py</pre></div>
-        <div class="setup"><h3>Run the tests</h3><pre>python -m unittest discover tests
-
-# Then open:
-http://127.0.0.1:5000</pre><p class="hero-note">On macOS/Linux, activate the environment with <code>source venv/bin/activate</code>.</p></div>
-      </div>
-      <div class="project-links"><a class="btn small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP" target="_blank" rel="noopener">View project repository</a><a class="btn ghost small" href="#demo">Explore interactive demo</a></div>
-    </div>
-  </section>
+  
   <section class="block" id="demo">
     <div class="wrap">
       <div class="demo-heading">
