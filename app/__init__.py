@@ -17,7 +17,7 @@ def create_app(test_config=None):
     app = Flask(__name__, instance_relative_config=True)
     app.config.from_mapping(
         SECRET_KEY=os.environ.get("SECRET_KEY", DEFAULT_SECRET),
-        DATABASE=os.path.join(app.instance_path, "expenses.db"),
+        DATABASE=os.environ.get("DATABASE_PATH", os.path.join(app.instance_path, "expenses.db")),
         CSRF_ENABLED=True,
         LOG_TO_FILE=True,
         SEED_DEMO=os.environ.get("SEED_DEMO", "1") == "1",   # sample data when DB is empty
