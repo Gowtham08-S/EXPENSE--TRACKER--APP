@@ -2,7 +2,7 @@
 
 ## How to record (free)
 - **Windows:** press `Win + G` (Xbox Game Bar) -> click the record button. Or use **OBS Studio** or **Loom**.
-- Open your **live website** (or `http://127.0.0.1:5000`), use a full-screen browser window, and close other tabs.
+- Until GitHub Pages is enabled, run the app locally at `http://127.0.0.1:5000`. Use a full-screen browser window and close other tabs.
 - Speak slowly. Do not worry about small mistakes.
 
 ## Where to put the video
@@ -11,7 +11,7 @@ Upload to **YouTube (Unlisted)** or **Google Drive (Anyone with the link -> View
 ## Script
 
 **0:00 - Intro (15 s)**
-"Hi, I'm <your name>. This is my Python capstone project: an Expense Tracker built with Flask and SQLite. It lets you record expenses, set budgets and see where your money goes."
+"Hi, I'm Gowtham. This is my Python capstone project: an Expense Tracker built with Flask and SQLite. It lets you record expenses, set budgets and see where your money goes."
 
 **0:15 - Dashboard (30 s)**
 Show the dashboard. "The dashboard shows total spending, number of transactions, average per day and the top category. Here is spending by category and the last six months. I can change the month at the top." Pick another month.
@@ -29,4 +29,4 @@ Open **Expenses**. Search for a word, filter by category, then **Edit** one expe
 Show VS Code or GitHub. "The code is split into layers: routes, services, repository and validators. All SQL is in one file with parameterised queries. There is logging to `logs/app.log`, custom exceptions, CSRF protection, and 34 automated tests." Run `python -m unittest discover tests` and show the OK result.
 
 **2:35 - Close (10 s)**
-"The project is deployed live and the code is on GitHub. Thank you for watching."
+"The project code is on GitHub. After GitHub Pages is enabled, the interactive demo will be available from the repository README. Thank you for watching."

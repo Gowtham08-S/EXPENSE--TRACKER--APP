@@ -1,19 +1,19 @@
 # Deployment Guide
 
-There are two ways to publish this project. For the capstone **Live Website** deliverable, use **Option A** (fastest, never sleeps).
+There are two ways to publish this project. For the capstone **Live Website** deliverable, push the updated project first, then use **Option A** (fastest, never sleeps).
 
 ## Option A: GitHub Pages (recommended, about 2 minutes, free)
 The folder `docs/` contains `index.html`: a complete website with an interactive demo, features, architecture and database schema.
 
-1. Push the project to a GitHub repository named **`expense-tracker`** (the links in the project assume this name).
+1. Push the project to a GitHub repository named **`EXPENSE--TRACKER--APP`** (https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP).
 2. On GitHub open the repo -> **Settings** -> **Pages** (left menu).
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Set **Branch** to `main` and the folder to **`/docs`**, then click **Save**.
 5. Wait 1-2 minutes and refresh the Pages screen. A green box shows:
-   **Your site is live at `https://gowtham08-s.github.io/expense-tracker/`**
+   **Your site is live at `https://gowtham08-s.github.io/EXPENSE--TRACKER--APP/`**
 6. Open that link and check that the demo works. This is your **Live Website** link.
 
-If the repo has a different name, the site URL is `https://gowtham08-s.github.io/<repo-name>/`. Also update the GitHub links inside `docs/index.html` and `README.md`.
+If the repo has a different name, the site URL is `https://gowtham08-s.github.io/<repository-name>/`. Also update the GitHub links inside `docs/index.html` and `README.md`.
 
 > The Pages site is a static, browser-based version of the app (GitHub Pages cannot run Python). It stores data in the visitor's browser. The complete Python/Flask/SQLite code is in the same repository.
 

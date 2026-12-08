@@ -13,9 +13,9 @@ I just finished my Python capstone project: a full Expense Tracker built with Fl
 
 Biggest lesson: storing money as integer paise instead of floats, and keeping all SQL in one layer, made the whole project easier to test and trust.
 
-🌐 Live demo: https://gowtham08-s.github.io/expense-tracker/
-💻 GitHub: https://github.com/Gowtham08-S/expense-tracker
-🎥 Demo video: <paste your video link>
+🌐 Live demo: https://gowtham08-s.github.io/EXPENSE--TRACKER--APP/
+💻 GitHub: https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP
+🎥 Demo video: Add the video URL after recording
 
 Thank you to everyone who supported this journey! 🙏
 

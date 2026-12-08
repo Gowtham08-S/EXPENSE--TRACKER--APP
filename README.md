@@ -4,9 +4,9 @@ A portfolio-ready web application to record expenses, set monthly budgets and un
 
 | | |
 |---|---|
-| 🌐 **Live website** | https://gowtham08-s.github.io/expense-tracker/ |
-| 🎥 **Demo video** | <PASTE YOUR VIDEO LINK HERE> |
-| 💻 **Source code** | https://github.com/Gowtham08-S/expense-tracker |
+| 🌐 **GitHub Pages URL** *(enable Pages first)* | https://gowtham08-s.github.io/EXPENSE--TRACKER--APP/ |
+| 🎥 **Demo video** | To be added after recording |
+| 💻 **Source code** | https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP |
 
 ![Dashboard](docs/screenshots/dashboard.png)
 
@@ -86,7 +86,7 @@ Full schema file: [`app/schema.sql`](app/schema.sql)
 
 ## Project Structure
 ```
-expense-tracker/
+EXPENSE--TRACKER--APP/
 ├── run.py                  # start the dev server
 ├── app/
 │   ├── __init__.py         # application factory, error handlers
@@ -108,8 +108,8 @@ expense-tracker/
 
 ## Setup and Run
 ```bash
-git clone https://github.com/Gowtham08-S/expense-tracker.git
-cd expense-tracker
+git clone https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP.git
+cd EXPENSE--TRACKER--APP
 
 python -m venv venv
 venv\Scripts\activate          # Windows  (macOS/Linux: source venv/bin/activate)
@@ -137,7 +137,7 @@ python -m unittest discover tests
 - Unexpected errors are logged with a full traceback, and the user sees a generic 500 page.
 
 ## Live Website and Deployment
-- **Live demo site (GitHub Pages):** [`docs/index.html`](docs/index.html) is a self-contained website with an interactive JavaScript version of the tracker, plus the architecture and database documentation. Data stays in the visitor's browser.
+- **GitHub Pages demo:** [`docs/index.html`](docs/index.html) is a self-contained website with an interactive JavaScript version of the tracker, plus architecture and database documentation. Enable Pages in repository Settings (branch `main`, folder `/docs`) before sharing the URL. Data stays in the visitor's browser.
 - **Full Flask + SQLite app:** runs locally (above) or on Render using `render.yaml` / `Procfile`.
 - Step-by-step guide for both: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
 - Note: on free Flask hosting SQLite data is temporary; sample data reloads automatically.
@@ -146,4 +146,4 @@ python -m unittest discover tests
 User accounts and login, recurring expenses, charts with Chart.js, PostgreSQL, Docker, REST API.
 
 ## Author
-**YOUR NAME** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/Gowtham08-S)
+**Gowtham** · [GitHub](https://github.com/Gowtham08-S)
