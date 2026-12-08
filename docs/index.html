@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f7fb">
-<title>Expense Tracker — Live Demo</title>
-<meta name="description" content="Try the interactive Expense Tracker demo: organize expenses, explore spending trends, set budgets and export a CSV.">
+<title>Expense Tracker — Python Capstone Project</title>
+<meta name="description" content="A Python, Flask and SQLite expense-tracking capstone with budgets, a spending dashboard, automated tests, and an interactive live demo.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-size='48' font-family='Arial' font-weight='700' fill='white'%3E%24%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -78,22 +78,84 @@ input:focus,select:focus,.tab:focus-visible,.btn:focus-visible,button:focus-visi
 footer.site{padding:20px 0 30px;color:var(--muted);font-size:.8rem;text-align:center}
 @media(max-width:700px){.wrap{width:min(100% - 24px,1120px)}header.site .bar{height:62px}.hero{padding:48px 0 30px}.demo-heading{display:block}.demo-heading p{margin-top:7px}.shell-top{padding:12px 12px 0}.tabs{overflow-x:auto;flex-wrap:nowrap}.tab{white-space:nowrap;padding:10px 9px;font-size:.81rem}#app{padding:12px}.grid2{grid-template-columns:1fr}.filters input,.filters select{flex:1;min-width:130px}}
 @media(max-width:420px){.hero h1{font-size:2.2rem}.btn{padding:9px 12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi strong{font-size:1.1rem}.two{grid-template-columns:1fr}.page-head{align-items:flex-start}}
+.main-nav{display:flex;align-items:center;gap:18px;color:var(--muted);font-size:.87rem;font-weight:650}.main-nav a:hover{color:var(--brand)}
+.project{padding:42px 0 32px}.section-head{margin:0 0 20px}.section-head h2{margin:4px 0 7px;font-size:clamp(1.55rem,3vw,2rem);letter-spacing:-.04em}.section-head p{margin:0;color:var(--muted);max-width:720px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.feature-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 8px 24px rgba(16,24,40,.04)}.feature-card h3{margin:0 0 7px;font-size:1rem}.feature-card p{margin:0;color:var(--muted);font-size:.9rem}
+.tech-row{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 0}.tech-chip{border:1px solid var(--line);background:var(--soft);color:var(--brand);border-radius:99px;padding:5px 10px;font-size:.79rem;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.gallery figure{margin:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.gallery img{display:block;width:100%;height:auto}.gallery figcaption{padding:10px 13px;color:var(--muted);font-size:.84rem;font-weight:650}
+.architecture{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}.arch-step{position:relative;padding:15px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;text-align:center}.arch-step strong{display:block;font-size:.9rem}.arch-step span{display:block;margin-top:4px;color:var(--muted);font-size:.78rem}.arch-step:not(:last-child)::after{content:'→';position:absolute;right:-12px;top:50%;transform:translate(50%,-50%);z-index:2;color:var(--brand);font-weight:800}
+.setup-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.setup{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px}.setup h3{margin:0 0 9px;font-size:1rem}.setup pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:13px;color:var(--text);font-size:.83rem;line-height:1.65}.project-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:760px){.main-nav{display:none}.feature-grid{grid-template-columns:1fr 1fr}.architecture{grid-template-columns:1fr}.arch-step:not(:last-child)::after{content:'↓';right:50%;top:auto;bottom:-13px;transform:translate(50%,50%)}}
+@media(max-width:560px){.feature-grid,.gallery,.setup-grid{grid-template-columns:1fr}.project{padding-top:24px}}
 </style>
 </head>
 <body>
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Expense Tracker home"><span class="brand-mark" aria-hidden="true">₹</span><span>Expense Tracker<small>PERSONAL FINANCE</small></span></a>
+    <a class="brand" href="#top" aria-label="Expense Tracker home"><span class="brand-mark" aria-hidden="true">₹</span><span>Expense Tracker<small>PYTHON CAPSTONE</small></span></a>
+    <nav class="main-nav" aria-label="Project navigation"><a href="#project">Project</a><a href="#architecture">Architecture</a><a href="#screenshots">Screenshots</a><a href="#setup">Run locally</a></nav>
     <a class="btn small" href="#demo">Open demo <span aria-hidden="true">↘</span></a>
   </div>
 </header>
 <main id="top">
   <section class="hero wrap">
-    <p class="eyebrow"><i aria-hidden="true"></i> Interactive live demo</p>
-    <h1>Know where your money goes.</h1>
-    <p class="lead">A clear, simple way to track everyday expenses, keep monthly budgets in view, and understand your spending habits.</p>
-    <div class="cta"><a class="btn" href="#demo">Explore the demo <span aria-hidden="true">↓</span></a></div>
-    <p class="hero-note">Sample entries are ready to explore. No account needed.</p>
+    <p class="eyebrow"><i aria-hidden="true"></i> Python capstone project</p>
+    <h1>Expense tracking, built with Python.</h1>
+    <p class="lead">A complete Flask and SQLite application for recording expenses, managing monthly budgets, and understanding spending—paired with an interactive browser demo.</p>
+    <div class="cta"><a class="btn" href="#demo">Try the live demo <span aria-hidden="true">↓</span></a><a class="btn ghost" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP" target="_blank" rel="noopener">View source on GitHub</a></div>
+    <div class="tech-row" style="justify-content:center"><span class="tech-chip">Python 3.12</span><span class="tech-chip">Flask</span><span class="tech-chip">SQLite</span><span class="tech-chip">34 automated tests</span></div>
+  </section>
+  <section class="project block" id="project">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Project overview</span><h2>A practical Python finance application</h2><p>The capstone combines a layered Flask backend with a responsive interface. The deployed GitHub Pages workspace below is a browser-only demo; the full Flask application runs locally using the setup instructions.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><h3>Expense management</h3><p>Create, review, edit and delete transactions with input validation, categories, payment methods and date filters.</p></article>
+        <article class="feature-card"><h3>Spending dashboard</h3><p>See totals, transaction counts, daily averages, category breakdowns and a rolling six-month view.</p></article>
+        <article class="feature-card"><h3>Monthly budgets</h3><p>Set per-category limits and monitor progress with clear under-budget, nearing-limit and over-budget states.</p></article>
+        <article class="feature-card"><h3>Search and CSV export</h3><p>Filter transactions by month, category or description, then export the displayed expense records.</p></article>
+        <article class="feature-card"><h3>Safe application design</h3><p>Use parameterized SQL, CSRF checks, typed application errors and user-friendly error pages.</p></article>
+        <article class="feature-card"><h3>Tested and maintainable</h3><p>Separate routes, business logic and persistence; 34 automated tests cover core behavior and error handling.</p></article>
+      </div>
+      <div class="tech-row"><span class="tech-chip">Python 3.12</span><span class="tech-chip">Flask</span><span class="tech-chip">SQLite</span><span class="tech-chip">Jinja2</span><span class="tech-chip">HTML + CSS</span><span class="tech-chip">unittest</span><span class="tech-chip">Gunicorn</span></div>
+    </div>
+  </section>
+  <section class="project block" id="architecture">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Application architecture</span><h2>Clear separation of responsibilities</h2><p>HTTP requests flow through the route layer, then business rules and repository queries, before reaching the SQLite database. Validation and templates support the request layer.</p></div>
+      <div class="architecture" aria-label="Application flow">
+        <div class="arch-step"><strong>Browser</strong><span>Forms and pages</span></div><div class="arch-step"><strong>routes.py</strong><span>HTTP, CSRF, rendering</span></div><div class="arch-step"><strong>services.py</strong><span>Business rules</span></div><div class="arch-step"><strong>repository.py</strong><span>Parameterized SQL</span></div><div class="arch-step"><strong>SQLite</strong><span>Categories, expenses, budgets</span></div>
+      </div>
+      <p class="hero-note">Supporting modules include validators, typed exceptions, logging, money formatting and date utilities. Stored amounts use integer paise to avoid floating-point rounding.</p>
+    </div>
+  </section>
+  <section class="project block" id="screenshots">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Flask application preview</span><h2>Key screens from the Python app</h2><p>These screenshots show the full Flask application interface, separate from the browser-only demo on this page.</p></div>
+      <div class="gallery">
+        <figure><img src="screenshots/dashboard.png" alt="Expense Tracker Flask dashboard with spending summary and chart" loading="lazy"><figcaption>Dashboard and spending summary</figcaption></figure>
+        <figure><img src="screenshots/expenses.png" alt="Expense Tracker Flask expense list" loading="lazy"><figcaption>Expense list and management</figcaption></figure>
+        <figure><img src="screenshots/add-expense.png" alt="Expense Tracker Flask add expense form" loading="lazy"><figcaption>Validated expense form</figcaption></figure>
+        <figure><img src="screenshots/budgets.png" alt="Expense Tracker Flask monthly budgets" loading="lazy"><figcaption>Monthly category budgets</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="project block" id="setup">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Get started</span><h2>Run the Python capstone locally</h2><p>Clone the source, install the requirements, then start Flask. The app initializes its SQLite database with sample data on first launch.</p></div>
+      <div class="setup-grid">
+        <div class="setup"><h3>Install and run</h3><pre>git clone https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP.git
+cd EXPENSE--TRACKER--APP
+python -m venv venv
+venv\Scripts\activate  # Windows
+pip install -r requirements.txt
+python run.py</pre></div>
+        <div class="setup"><h3>Run the tests</h3><pre>python -m unittest discover tests
+
+# Then open:
+http://127.0.0.1:5000</pre><p class="hero-note">On macOS/Linux, activate the environment with <code>source venv/bin/activate</code>.</p></div>
+      </div>
+      <div class="project-links"><a class="btn small" href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP" target="_blank" rel="noopener">View project repository</a><a class="btn ghost small" href="#demo">Explore interactive demo</a></div>
+    </div>
   </section>
   <section class="block" id="demo">
     <div class="wrap">
@@ -118,7 +180,7 @@ footer.site{padding:20px 0 30px;color:var(--muted);font-size:.8rem;text-align:ce
     </div>
   </section>
 </main>
-<footer class="site"><div class="wrap">Expense Tracker · Interactive demo</div></footer>
+<footer class="site"><div class="wrap">Expense Tracker · Python, Flask and SQLite capstone · <a href="https://github.com/Gowtham08-S/EXPENSE--TRACKER--APP" target="_blank" rel="noopener">Source code on GitHub</a></div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 (function () {
